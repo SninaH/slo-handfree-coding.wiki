@@ -2,9 +2,9 @@
 
 ### seznam vseh ukazov je na voljo tu:
 
-[ukazi za Slo-handsfree-coding](https://github.com/SninaH/slo-handfree-coding/wiki/Tutorial-in-navodila-za-testiranje#tutorial-in-navodila-za-testiranje-za-slo-handsfree-coding)
+[ukazi za Slo-handsfree-coding](https://github.com/SninaH/slo-handfree-coding/wiki/Ukazi-za-Slo%E2%80%90handsfree%E2%80%90coding)
 
-[Tutorial in navodila za testiranje za Slo-handsfree-coding](Dokumentacija%20Slo-handsfree-coding%20af0ce55507834d5d84fd278590377f02/Tutorial%20in%20navodila%20za%20testiranje%20za%20Slo-handsfre%20efa7e71ce44947f8a1090f534f4ef72f.md)
+[Tutorial in navodila za testiranje za Slo-handsfree-coding](https://github.com/SninaH/slo-handfree-coding/wiki/Tutorial-in-navodila-za-testiranje#tutorial-in-navodila-za-testiranje-za-slo-handsfree-coding)
 
 # Uvod
 
