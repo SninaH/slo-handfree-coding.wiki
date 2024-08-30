@@ -1,8 +1,8 @@
 # Dokumentacija Slo-handsfree-coding
 
-### seznam vseh ukazov je na voljo tu: [](Dokumentacija%20Slo-handsfree-coding%20af0ce55507834d5d84fd278590377f02/ukazi%20za%20Slo-handsfree-coding%202c2c47b671204f4283765995d2a1cbfc.md)
+### seznam vseh ukazov je na voljo tu:
 
-[ukazi za Slo-handsfree-coding](Dokumentacija%20Slo-handsfree-coding%20af0ce55507834d5d84fd278590377f02/ukazi%20za%20Slo-handsfree-coding%202c2c47b671204f4283765995d2a1cbfc.csv)
+[ukazi za Slo-handsfree-coding](https://github.com/SninaH/slo-handfree-coding/wiki/Tutorial-in-navodila-za-testiranje#tutorial-in-navodila-za-testiranje-za-slo-handsfree-coding)
 
 [Tutorial in navodila za testiranje za Slo-handsfree-coding](Dokumentacija%20Slo-handsfree-coding%20af0ce55507834d5d84fd278590377f02/Tutorial%20in%20navodila%20za%20testiranje%20za%20Slo-handsfre%20efa7e71ce44947f8a1090f534f4ef72f.md)
 
