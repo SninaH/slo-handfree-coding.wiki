@@ -1,5 +1,3 @@
-# Tutorial in navodila za testiranje za Slo-handsfree-coding
-
 Hvala vam za sodelovanje pri testiranju mojega izdelka za diplomsko nalogo. Slo-handsfree-coding je priključek za urejevalnik kode VScode, ki govor pretvori v python kodo.
 
 Kot prvo si najprej naložite priključek Slo-handsfree-coding in vsa potrebna orodja pri tem. 
