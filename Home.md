@@ -28,7 +28,10 @@ Slo-handsfree-coding je priljuček za Virtual Studio Code oz. na kratko VScode. 
     ali pa v terminalu poženite:
     
     ```
-    # if you use VS Codecode --install-extension my-extension-0.0.1.vsix# if you use VS Code Insiderscode-insiders --install-extension my-extension-0.0.1.vsix
+    # if you use VS Code
+    code --install-extension my-extension-0.0.1.vsix
+    # if you use VS Code Insiders
+    code-insiders --install-extension my-extension-0.0.1.vsix
     ```
     
 - Priključek je namenjen uporabi z razpoznavalnikom https://github.com/clarinsi/Slovene_ASR_e2e. Za to boste potrebovali docker.
