@@ -17,13 +17,13 @@ Slo-handsfree-coding je priljuček za Virtual Studio Code oz. na kratko VScode. 
 - Za namestiti priključek v VScode lahko:
     1. Pojdite na Extensions view 
         
-        ![extensions-popular.png](Dokumentacija%20Slo-handsfree-coding%20af0ce55507834d5d84fd278590377f02/extensions-popular.png)
+        ![image](https://github.com/user-attachments/assets/fbfa5a67-6c3e-44b4-bb56-66b9c9f2fcef)
         
     2. Kliknite **Views and More Actions...**
         
-        ![extensions-popular.png](Dokumentacija%20Slo-handsfree-coding%20af0ce55507834d5d84fd278590377f02/extensions-popular%201.png)
+        ![image](https://github.com/user-attachments/assets/e717334f-b4c8-4322-8681-2758f99d86c0)
         
-    3. Označite **Install from VSIX...**
+    3. Izberite **Install from VSIX...**
     
     ali pa v terminalu poženite:
     
